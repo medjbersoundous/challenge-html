@@ -1,0 +1,46 @@
+.road {
+  width: 60%;
+  height: 100px;
+  background-color: gray;
+  position: relative;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.car {
+  width: 100px;
+  height: 40px;
+  background-color: red;
+  border-radius: 10px;
+  position: absolute;
+  bottom: 20px;
+  left: -120px; 
+  animation: drive 4s linear infinite;
+}
+
+.wheel {
+  width: 20px;
+  height: 20px;
+  background-color: black;
+  border-radius: 50%;
+  position: absolute;
+  bottom: -10px;
+}
+
+.left {
+  left: 10px;
+}
+
+.right {
+  right: 10px;
+}
+
+@keyframes drive {
+  0% {
+    left: -120px;
+  }
+
+  100% {
+    left: 100%;
+  }
+}
